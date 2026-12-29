@@ -96,3 +96,10 @@ Close the game and delete the `PopsBangs` files from the `mods` folder.
 - This is a test version.
 - The "Game's own" sound is experimental. If a vehicle does not support it, one of the mod's sounds plays instead.
 - The log file is in French.
+
+## Source code / Code source
+
+The full source is in `src/`. Run `compiler.bat` (Visual Studio 2022, C++ tools) to build `build/PopsBangs.asi` yourself.
+Le code complet est dans `src/`. Lancez `compiler.bat` (Visual Studio 2022, outils C++) pour fabriquer `build/PopsBangs.asi`.
+
+License / Licence : MIT (see `LICENSE`).
